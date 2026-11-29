@@ -2,6 +2,7 @@
 layout: index
 title: Home
 title_key: navigation.home
+stories_heading: "Tlaxcala Tree"
 ---
 
 {% assign lang = site.data.languages[site.telar_language] | default: site.data.languages.en %}
@@ -18,3 +19,5 @@ title_key: navigation.home
 -->
 
 {{ lang.index_page.welcome | default: site.data.languages.en.index_page.welcome | markdownify }}
+
+What could a painted family tree prove in colonial mexico.
